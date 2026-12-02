@@ -72,7 +72,7 @@ INSPECTION: dict[str, tuple[str, str]] = {
     "TR-9": ("docs/testing/test-plan.md", "Process: defects get regression tests"),
     "PR-1": ("docs/requirement-ids.txt", "SRS v1.0 maintained by the team"),
     "PR-2": ("docs/architecture.md", "Architecture documentation and ADRs"),
-    "PR-3": ("AGENTS.md", "Development plan and issue workflow"),
+    "PR-3": ("brain/resources/process/cerebra-dev-workflow.md", "Development plan and issue workflow"),
     "PR-4": ("docs/traceability.csv", "This matrix, checked by scripts/traceability.py in CI"),
     "PR-5": (
         ".github/workflows/ci.yml",
@@ -83,7 +83,7 @@ INSPECTION: dict[str, tuple[str, str]] = {
     "PR-8": ("docs/developer-api.md", "User guide and developer API documentation"),
     "PR-9": ("scripts/validate_brain.py", "PARA vault validated in CI"),
     "PR-10": ("brain/index.md", "Stage deliverable: SRS, vault, research notes"),
-    "PR-11": ("AGENTS.md", "AI-assisted development rules and human review"),
+    "PR-11": ("brain/resources/process/cerebra-dev-workflow.md", "AI-assisted development rules and human review"),
     "SK-1.1": (
         "skills/video-to-playlist/SKILL.md",
         "Skill workflow; validated by validate_skills.py",
